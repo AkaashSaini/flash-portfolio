@@ -92,7 +92,14 @@ http://127.0.0.1:5000/
 
 ## 📸 Screenshots
 
-(Add screenshots of your website here for better presentation)
+<img width="1350" height="474" alt="image" src="https://github.com/user-attachments/assets/e2b42f89-85a8-45e4-9e1e-a34ebc412c4d" />
+<img width="1348" height="639" alt="image" src="https://github.com/user-attachments/assets/6fb6035b-26b5-4327-93d5-39357133dfcf" />
+<img width="1349" height="637" alt="image" src="https://github.com/user-attachments/assets/aecad862-6ed0-4298-b0db-b9b137fefee9" />
+<img width="1346" height="634" alt="image" src="https://github.com/user-attachments/assets/612da31e-b7d1-46d2-86c0-c12b2297839d" />
+
+
+
+
 
 ---
 
