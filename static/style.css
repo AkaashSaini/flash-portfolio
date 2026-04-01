@@ -1,0 +1,18 @@
+html {
+    scroll-behavior: smooth;
+}
+
+div[id] {
+    scroll-margin-top: 70px; /* adjust based on navbar height */
+}
+
+#navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+}
+

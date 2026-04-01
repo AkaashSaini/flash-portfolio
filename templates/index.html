@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Akash Saini - Developer</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+          integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="{{url_for('static',filename='style.css')}}">
+
+    <!-- Montserrat -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat&display=swap" rel="stylesheet">
+
+</head>
+<body class="">
+<div id="navbar">
+    <nav class="navbar navbar-expand-lg navbar-light bg-white">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Akash Saini</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#portfolio">Portfolio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Get In Touch</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</div>
+<div class="container-fluid" id="home">
+
+    <div class="position-relative overflow-hidden text-center ">
+        <div class="col-md-5 p-lg-5 mx-auto my-5">
+            <h1 class="display-4 fw-normal">Need A Website</h1>
+            <p class="lead fw-normal">for you small Business but dont have the Budget for Something Custom?</p>
+            <a class="btn btn-outline-secondary" href="#">Contact Me!</a>
+        </div>
+        <div class="product-device shadow-sm d-none d-md-block"></div>
+        <div class="product-device product-device-2 shadow-sm d-none d-md-block"></div>
+    </div>
+
+</div>
+
+<div id="portfolio">
+
+    <div class="container px-4 py-5" id="custom-cards">
+        <h2 class="pb-2 border-bottom">Look No Further!</h2>
+        <p>I love creating websites for people who are just venturing out and building their business. But, I understand
+            that spending thousands on a custom website is unlikely to fit in the budget. I can offer deep discounts for
+            those who are willing to give up the reins on the design decisions. You give me your content (photos, text,
+            etc.) and I will build you a beautiful, custom website. Something that will make you stand out from the
+            crowd. Get in touch to find out more.</p>
+        <div class="row row-cols-1 row-cols-lg-3 align-items-stretch g-4 py-5">
+            <div class="col">
+                <div class="card card-cover h-100 overflow-hidden text-white bg-dark rounded-5 shadow-lg"
+                     style="background-image: url({{ url_for('static', filename='images/earth.jpg') }}); background-size:cover; background-position:center;">
+                    <div class="d-flex flex-column h-100 p-5 pb-3 text-white text-shadow-1">
+                        <h2 class="pt-5 mt-5 mb-4 display-6 lh-1 fw-bold">Short title, long jacket</h2>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card card-cover h-100 overflow-hidden text-white bg-dark rounded-5 shadow-lg"
+                     style="background-image: url({{url_for('static',filename='images/flower.jpg')}}); background-size:cover; background-position:center">
+                    <div class="d-flex flex-column h-100 p-5 pb-3 text-white text-shadow-1">
+                        <h2 class="pt-5 mt-5 mb-4 display-6 lh-1 fw-bold">Much longer title that wraps to multiple
+                            lines</h2>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card card-cover h-100 overflow-hidden text-white bg-dark rounded-5 shadow-lg"
+                     style="background-image: url({{url_for('static',filename='images/sea.jpg')}}); background-size:cover; background-position:center;">
+                    <div class="d-flex flex-column h-100 p-5 pb-3 text-shadow-1">
+                        <h2 class="pt-5 mt-5 mb-4 display-6 lh-1 fw-bold">Another longer title belongs here</h2>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<div id="about">
+
+    <div class="container">
+
+        <h1 class="">Hello I'm Akash!</h1>
+        <hr>
+        <p class="">I am a web and font designer based in india. I have been working as a freelance
+            designer and front-end and backend developer since 2019. I specialize in creating sites for individuals
+            and small businesses. You shouldn’t have to settle for cheap solutions or generic templates. I provide
+            custom designs at affordable prices. Take a look at my portfolio, if you think I’d be a good match send
+            me an email with some details about your project.
+
+            I also offer graphic design and custom typography services for newsletters, social media, banner ads,
+            product design, etc. Check out my Dribbble page for a list of all the services I provide.</p>
+
+    </div>
+</div>
+
+<div id="contact">
+    <div class="container my-5">
+        <div class="row align-items-center">
+
+            <!-- Left Side (Image) -->
+            <div class="col-md-6">
+                <img src="{{ url_for('static', filename='images/handshake.jpg') }}"
+                     class="img-fluid rounded"
+                     alt="Image">
+            </div>
+
+            <!-- Right Side (Content) -->
+            <div class="col-md-6">
+                <form>
+                    <h1 class="h3 mb-3 fw-normal">Get In Touch!</h1>
+                    <div class="form-floating m-3">
+                        <input type="text" class="form-control" placeholder="Name">
+                        <label>Name</label>
+                    </div>
+                    <div class="form-floating m-3">
+                        <input type="email" class="form-control" placeholder="name@example.com">
+                        <label>Email</label>
+                    </div>
+                    <div class="form-floating m-3">
+                        <textarea class="form-control" placeholder="Leave a Message" style="height:120px"></textarea>
+                        <label>Message</label>
+                    </div>
+                    <button class="w-100 btn btn-lg btn-primary m-3" type="submit">Sign in</button>
+                </form>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+<footer class="mt-auto text-center">
+    <p>Created By @AkashSaini</p>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+</body>
+</html>
